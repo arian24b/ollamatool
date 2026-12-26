@@ -2,6 +2,63 @@
 
 <!-- version list -->
 
+## v1.3.7 (2026-12-26)
+
+### Bug Fixes
+
+- Ship only the Ollama CLI module and publish new versions once
+  ([`2b081cf`](https://github.com/arian24b/ollamatools/commit/2b081cffa76627a4788da85bb09150e53751930c))
+
+### Build System
+
+- Depend on cfuicli (PyPI name of cfui) ([#14](https://github.com/arian24b/ollamatools/pull/14),
+  [`bbe7438`](https://github.com/arian24b/ollamatools/commit/bbe74387eecbbd9a45d104093ff1a2a78cbf1f10))
+
+- Support Python 3.12-3.15 (default 3.15) ([#14](https://github.com/arian24b/ollamatools/pull/14),
+  [`bbe7438`](https://github.com/arian24b/ollamatools/commit/bbe74387eecbbd9a45d104093ff1a2a78cbf1f10))
+
+- Use cfuicli from PyPI ([#14](https://github.com/arian24b/ollamatools/pull/14),
+  [`bbe7438`](https://github.com/arian24b/ollamatools/commit/bbe74387eecbbd9a45d104093ff1a2a78cbf1f10))
+
+### Chores
+
+- **deps**: Update setup-uv for builds and releases
+  ([`05d6d4c`](https://github.com/arian24b/ollamatools/commit/05d6d4cdb1914e1f0bdeaf7defc7d96ba63df637))
+
+- **deps**: Upgrade dependencies, lockfiles and CI actions
+  ([#17](https://github.com/arian24b/ollamatools/pull/17),
+  [`3f652a0`](https://github.com/arian24b/ollamatools/commit/3f652a0104f03d3a88959df98fd945dbf9719aab))
+
+### Code Style
+
+- Format cf-cli-ui skill example for ruff format
+  ([#14](https://github.com/arian24b/ollamatools/pull/14),
+  [`bbe7438`](https://github.com/arian24b/ollamatools/commit/bbe74387eecbbd9a45d104093ff1a2a78cbf1f10))
+
+### Documentation
+
+- EN/FA README, add cf-cli-ui skill ([#14](https://github.com/arian24b/ollamatools/pull/14),
+  [`bbe7438`](https://github.com/arian24b/ollamatools/commit/bbe74387eecbbd9a45d104093ff1a2a78cbf1f10))
+
+- Explain how backup and restore work; fix metadata
+  ([#15](https://github.com/arian24b/ollamatools/pull/15),
+  [`4801be8`](https://github.com/arian24b/ollamatools/commit/4801be8303f6a52ba4d2ef828da42f6eedc4fb02))
+
+### Refactoring
+
+- Move CLI onto cfui (cf-style UI, common commands)
+  ([#14](https://github.com/arian24b/ollamatools/pull/14),
+  [`bbe7438`](https://github.com/arian24b/ollamatools/commit/bbe74387eecbbd9a45d104093ff1a2a78cbf1f10))
+
+- Move CLI onto cfui (drop typer/rich); rename update to update-models
+  ([#14](https://github.com/arian24b/ollamatools/pull/14),
+  [`bbe7438`](https://github.com/arian24b/ollamatools/commit/bbe74387eecbbd9a45d104093ff1a2a78cbf1f10))
+
+- Use shared run_parallel and JOBS/BACKGROUND from cfui
+  ([#14](https://github.com/arian24b/ollamatools/pull/14),
+  [`bbe7438`](https://github.com/arian24b/ollamatools/commit/bbe74387eecbbd9a45d104093ff1a2a78cbf1f10))
+
+
 ## v1.3.6 (2026-10-10)
 
 ### Bug Fixes
